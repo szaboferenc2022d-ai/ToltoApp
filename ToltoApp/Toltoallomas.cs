@@ -8,5 +8,6 @@ namespace ToltoApp
     {
         string Azonosito { get; set; }
         string Varos { get; set; }
+
     }
 }
