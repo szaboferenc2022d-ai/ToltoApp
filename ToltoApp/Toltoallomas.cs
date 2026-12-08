@@ -6,13 +6,13 @@ namespace ToltoApp
 {
     internal class Toltoallomas
     {
-        string Azonosito { get; set; }
-        string Varos { get; set; }
-        string Tipus { get; set; }
-        int TeljesitmenyKW { get; set; }
-        int NapiToltesDb { get; set; }
-        int ArFtKWh { get; set; }
-        bool Uzemel { get; set; }
+        public string Azonosito { get; set; }
+        public string Varos { get; set; }
+        public string Tipus { get; set; }
+        public int TeljesitmenyKW { get; set; }
+        public int NapiToltesDb { get; set; }
+        public int ArFtKWh { get; set; }
+        public bool Uzemel { get; set; }
     
     
         public Toltoallomas(string azonosito, string varos, string tipus, int teljesitmenyKW, int napiToltesDb, int arFtKWh, bool uzemel )
